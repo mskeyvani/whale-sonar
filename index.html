@@ -46,7 +46,10 @@ tbody tr:hover{background:var(--s2)}tr:last-child td{border-bottom:0}
 .bar{display:flex;height:8px;border-radius:5px;overflow:hidden;background:var(--bd);min-width:80px;margin:8px 0}.bar i{display:block;height:100%}
 .bf{direction:ltr;padding:8px 0}
 .bfh,.bfr{display:grid;grid-template-columns:1fr 96px 1fr;gap:8px;align-items:center;padding:6px 16px}
-.bfh{font-size:12px;font-weight:700}.bfh span:nth-child(2){text-align:center}
+.bfh{font-size:12px;font-weight:700;direction:ltr}
+.bfh span:first-child{text-align:left}
+.bfh span:nth-child(2){text-align:center}
+.bfh span:last-child{text-align:right}
 .bfr:hover{background:var(--s2)}
 .side{display:flex;align-items:center;gap:8px}.side.s{justify-content:flex-end}
 .side i{display:block;height:16px;border-radius:5px;min-width:2px}.s i{background:linear-gradient(270deg,var(--r),color-mix(in srgb,var(--r) 45%,transparent))}.l i{background:linear-gradient(90deg,var(--g),color-mix(in srgb,var(--g) 45%,transparent))}
